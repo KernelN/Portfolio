@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alejandro Insausti - Game Design Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #191919;
+            --card-bg: #202020;
+            --hover-bg: #2c2c2c;
+            --text-primary: #ffffff;
+            --text-secondary: #9b9b9b;
+            --text-tertiary: #6b6b6b;
+            --accent-color: #0081f2; /* Notion blue-ish */
+            --tag-bg-blue: #242c36;
+            --tag-text-blue: #4d93d3;
+            --tag-bg-green: #212f27;
+            --tag-text-green: #44a66e;
+            --tag-bg-orange: #352820;
+            --tag-text-orange: #d18247;
+            --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol";
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            font-family: var(--font-family);
+            margin: 0;
+            padding: 0;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 96px; /* Simulates Notion's wide padding */
+        }
+
+        /* Cover Image Area */
+        .cover-image {
+            width: 100%;
+            height: 30vh;
+            max-height: 280px;
+            background: linear-gradient(135deg, #4e3764, #0a66c2); /* Fallback gradient based on your LinkedIn colors */
+            object-fit: cover;
+            object-position: center 50%;
+        }
+
+        /* Header / Profile Section */
+        .profile-header {
+            position: relative;
+            margin-top: -64px; /* Pull icon up over cover */
+            margin-bottom: 32px;
+        }
+
+        .profile-icon {
+            width: 124px;
+            height: 124px;
+            border-radius: 50%; /* LinkedIn uses circles, Notion uses squares. Rounded circle looks good here. */
+            border: 4px solid var(--bg-color);
+            background-color: var(--card-bg);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 64px;
+        }
+
+        .profile-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        h1 {
+            font-size: 40px;
+            font-weight: 700;
+            margin: 16px 0 8px 0;
+        }
+
+        .roles {
+            color: var(--text-secondary);
+            font-size: 18px;
+            margin-bottom: 24px;
+            font-weight: 500;
+        }
+
+        /* About / Quote Section */
+        .about-section {
+            border-left: 3px solid var(--text-primary);
+            padding-left: 14px;
+            margin: 24px 0;
+            font-size: 16px;
+            color: var(--text-primary);
+        }
+
+        /* Gallery / Projects Section */
+        .gallery-title {
+            font-size: 22px;
+            font-weight: 600;
+            margin: 48px 0 16px 0;
+            border-bottom: 1px solid var(--text-tertiary);
+            padding-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 16px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 4px;
+            overflow: hidden;
+            transition: background-color 0.2s ease;
+            box-shadow: 0 1px 0 rgba(255,255,255,0.05);
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .card:hover {
+            background-color: var(--hover-bg);
+        }
+
+        .card-image {
+            height: 140px;
+            background-color: #333; /* Placeholder gray */
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 12px 10px;
+        }
+
+        .card-title {
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        /* Tags */
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .tag {
+            font-size: 12px;
+            padding: 0 6px;
+            border-radius: 3px;
+            line-height: 18px;
+            white-space: nowrap;
+        }
+
+        .tag-blue { background-color: var(--tag-bg-blue); color: var(--tag-text-blue); }
+        .tag-green { background-color: var(--tag-bg-green); color: var(--tag-text-green); }
+        .tag-orange { background-color: var(--tag-bg-orange); color: var(--tag-text-orange); }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container { padding: 0 20px; }
+            h1 { font-size: 32px; }
+        }
+    </style>
+</head>
+<body>
+
+    <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=2070&auto=format&fit=crop" alt="Cover" class="cover-image">
+
+    <div class="container">
+        
+        <div class="profile-header">
+            <div class="profile-icon">
+                <span style="font-size: 60px;">👾</span>
+                </div>
+            
+            <h1>Alejandro Insausti</h1>
+            <div class="roles">Game Designer | Programmer (Unity & Unreal)</div>
+        </div>
+
+        <div class="about-section">
+            <p>
+                👋 <strong>Hi, I'm Alejandro.</strong> I'm a senior in a higher technical degree in Videogame Development.
+                <br><br>
+                I have experience working with <strong>OOP paradigms in C# and C++</strong>, specifically in <strong>Unity</strong> and <strong>Unreal</strong>.
+                I'm seeking to broaden my knowledge in order to expand my horizons and perform to the best of my abilities for the needs of each project.
+            </p>
+        </div>
+
+        <div class="gallery-title">My Projects</div>
+        
+        <div class="gallery-grid">
+            
+            <a href="https://github.com/YOUR_USERNAME/PROJECT_1" class="card" target="_blank">
+                <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?q=80&w=900&auto=format&fit=crop" class="card-image" alt="Project 1">
+                <div class="card-content">
+                    <div class="card-title">🕹️ Unity Prototype</div>
+                    <div class="tags">
+                        <span class="tag tag-blue">C#</span>
+                        <span class="tag tag-green">Game Design</span>
+                        <span class="tag tag-orange">Unity</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="#" class="card">
+                <img src="https://images.unsplash.com/photo-1605901309584-818e25960b8f?q=80&w=900&auto=format&fit=crop" class="card-image" alt="Project 2">
+                <div class="card-content">
+                    <div class="card-title">⚔️ Unreal Engine Project</div>
+                    <div class="tags">
+                        <span class="tag tag-blue">C++</span>
+                        <span class="tag tag-green">Level Design</span>
+                        <span class="tag tag-orange">Unreal</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="#" class="card">
+                <img src="https://images.unsplash.com/photo-1616499370260-485b3e5ed653?q=80&w=900&auto=format&fit=crop" class="card-image" alt="Project 3">
+                <div class="card-content">
+                    <div class="card-title">🚀 Wanderer Labs Work</div>
+                    <div class="tags">
+                        <span class="tag tag-blue">Development</span>
+                        <span class="tag tag-green">Teamwork</span>
+                    </div>
+                </div>
+            </a>
+
+        </div>
+
+        <div style="height: 100px;"></div> </div>
+
+</body>
+</html>
